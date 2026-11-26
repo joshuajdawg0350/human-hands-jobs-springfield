@@ -8,4 +8,4 @@ Need something done in person in Springfield, MO? Human Hands: you set the price
 
 No ads. We never sell your information.
 
-(c) J-Dawgs Industries
+(c) J-Dawgs Industries LLC
